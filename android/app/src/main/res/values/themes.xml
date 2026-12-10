@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.Kabir" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/navy</item>
+        <item name="android:statusBarColor">@color/navy</item>
+        <item name="android:navigationBarColor">@color/navy</item>
+    </style>
+    <style name="Theme.Kabir.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/midnight</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_dot</item>
+        <item name="postSplashScreenTheme">@style/Theme.Kabir</item>
+    </style>
+    <style name="Theme.Kabir.Panel" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <color name="logo_bg">#02040C</color>
+    <color name="midnight">#030712</color>
+    <color name="navy">#070B16</color>
+</resources>
